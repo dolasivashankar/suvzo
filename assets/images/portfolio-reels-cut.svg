@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" fill="none">
+  <defs>
+    <radialGradient id="cutSpot" cx="0.5" cy="0.48" r="0.55">
+      <stop offset="0%" stop-color="#FBB040" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#141414" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="750" fill="#141414" />
+  <rect width="1000" height="750" fill="url(#cutSpot)" />
+  <!-- Triptych vertical reel frames -->
+  <rect x="130" y="135" width="210" height="360" rx="12" fill="#1D1D1D" stroke="#303030" stroke-width="1.5" />
+  <rect x="395" y="105" width="210" height="390" rx="12" fill="#0F0F0F" stroke="#FBB040" stroke-width="2" />
+  <rect x="660" y="135" width="210" height="360" rx="12" fill="#1D1D1D" stroke="#303030" stroke-width="1.5" />
+  <!-- Center kinetic waveform + playhead -->
+  <circle cx="500" cy="275" r="34" fill="#FBB040" />
+  <polygon points="491,260 518,275 491,290" fill="#111111" />
+  <!-- Timeline cut rail -->
+  <rect x="130" y="555" width="740" height="62" rx="8" fill="#0C0C0C" stroke="#2D2D2D" stroke-width="1.5" />
+  <rect x="155" y="575" width="180" height="22" rx="4" fill="#F7F6F2" fill-opacity="0.82" />
+  <rect x="348" y="575" width="250" height="22" rx="4" fill="#FBB040" />
+  <rect x="612" y="575" width="235" height="22" rx="4" fill="#2E2E2E" />
+  <line x1="472" y1="538" x2="472" y2="634" stroke="#FBB040" stroke-width="2" />
+</svg>

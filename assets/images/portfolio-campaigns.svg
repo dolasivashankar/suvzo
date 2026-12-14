@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <radialGradient id="cycGlow" cx="0.5" cy="0.38" r="0.62">
+      <stop offset="0%" stop-color="#FBB040" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#FBB040" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#111111" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#111111" />
+  <rect width="1200" height="750" fill="url(#cycGlow)" />
+  <path d="M0 560 Q600 420 1200 560 L1200 750 L0 750 Z" fill="#1A1A1A" />
+  <path d="M140 120 L470 590 L730 590 L1060 120" stroke="#F7F6F2" stroke-opacity="0.14" stroke-width="1.5" />
+  <polygon points="600,150 770,480 430,480" fill="none" stroke="#FBB040" stroke-width="2.5" />
+  <circle cx="600" cy="360" r="78" fill="#FBB040" />
+  <circle cx="600" cy="360" r="30" fill="#111111" />
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="prodLens" cx="0.46" cy="0.46" r="0.52">
+      <stop offset="0%" stop-color="#332818" />
+      <stop offset="55%" stop-color="#111210" />
+      <stop offset="100%" stop-color="#191919" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#131313" />
+  <!-- Cinema letterbox safe-area guides -->
+  <rect x="75" y="70" width="650" height="460" stroke="#F7F6F2" stroke-opacity="0.16" stroke-width="1.5" />
+  <path d="M75 115 V70 H120 M680 70 H725 V115 M75 485 V530 H120 M680 530 H725 V485" stroke="#FBB040" stroke-width="2.5" />
+  <!-- Anamorphic horizontal lens flare -->
+  <rect x="110" y="298" width="580" height="4" fill="#FBB040" fill-opacity="0.32" />
+  <!-- Cinema prime lens rings -->
+  <circle cx="400" cy="300" r="165" fill="url(#prodLens)" stroke="#333333" stroke-width="2" />
+  <circle cx="400" cy="300" r="134" stroke="#F7F6F2" stroke-opacity="0.22" stroke-dasharray="4 7" />
+  <circle cx="400" cy="300" r="98" fill="#0B0B0B" stroke="#FBB040" stroke-opacity="0.65" stroke-width="1.5" />
+  <circle cx="400" cy="300" r="48" fill="#1B1712" stroke="#F7F6F2" stroke-opacity="0.3" />
+  <ellipse cx="364" cy="264" rx="26" ry="13" transform="rotate(-30 364 264)" fill="#F7F6F2" fill-opacity="0.2" />
+  <circle cx="670" cy="110" r="7" fill="#FBB040" />
+  <text x="105" y="114" fill="#F7F6F2" fill-opacity="0.6" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="3">REC // 4K CINEMA</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#151515" />
+  <!-- Color wheels top row -->
+  <g transform="translate(0, 20)">
+    <circle cx="215" cy="185" r="88" fill="#101010" stroke="#303030" stroke-width="2" />
+    <circle cx="215" cy="185" r="64" stroke="#FBB040" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="18 6" />
+    <circle cx="228" cy="175" r="8" fill="#FBB040" />
+
+    <circle cx="445" cy="185" r="88" fill="#101010" stroke="#303030" stroke-width="2" />
+    <circle cx="445" cy="185" r="64" stroke="#F7F6F2" stroke-opacity="0.4" stroke-width="2" />
+    <circle cx="434" cy="192" r="8" fill="#F7F6F2" />
+
+    <!-- Scope bars -->
+    <rect x="575" y="100" width="145" height="170" rx="6" fill="#0F0F0F" stroke="#2B2B2B" />
+    <path d="M590 230 L612 185 L635 205 L658 145 L682 175 L704 128" stroke="#FBB040" stroke-width="2.5" fill="none" />
+  </g>
+  <!-- Precision NLE Multi-track timeline -->
+  <g transform="translate(80, 355)">
+    <rect width="640" height="175" rx="8" fill="#0E0E0E" stroke="#2D2D2D" stroke-width="1.5" />
+    <rect x="24" y="34" width="160" height="28" rx="4" fill="#FBB040" />
+    <rect x="194" y="34" width="220" height="28" rx="4" fill="#F7F6F2" fill-opacity="0.88" />
+    <rect x="424" y="34" width="190" height="28" rx="4" fill="#333333" />
+
+    <rect x="24" y="76" width="245" height="24" rx="4" fill="#2B2419" stroke="#FBB040" stroke-opacity="0.55" />
+    <rect x="279" y="76" width="145" height="24" rx="4" fill="#262626" />
+    <rect x="434" y="76" width="180" height="24" rx="4" fill="#2B2419" stroke="#FBB040" stroke-opacity="0.55" />
+
+    <!-- Audio waveform track -->
+    <rect x="24" y="114" width="590" height="32" rx="4" fill="#181818" />
+    <path d="M36 130 H604" stroke="#777777" stroke-opacity="0.3" />
+    <!-- Playhead -->
+    <line x1="296" y1="12" x2="296" y2="164" stroke="#FBB040" stroke-width="2" />
+    <polygon points="288,12 304,12 296,24" fill="#FBB040" />
+  </g>
+</svg>

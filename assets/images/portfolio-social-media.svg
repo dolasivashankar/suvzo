@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" fill="none">
+  <rect width="960" height="1200" fill="#151515" />
+  <circle cx="480" cy="520" r="340" fill="#FBB040" fill-opacity="0.06" />
+  <!-- 4:5 Feed composition frame -->
+  <rect x="115" y="120" width="730" height="912" rx="12" fill="#F7F6F2" />
+  <!-- Editorial grid inside feed post -->
+  <rect x="165" y="175" width="630" height="515" rx="6" fill="#111111" />
+  <circle cx="480" cy="432" r="140" stroke="#FBB040" stroke-width="2" />
+  <circle cx="480" cy="432" r="56" fill="#FBB040" />
+  <!-- Editorial caption lines -->
+  <rect x="165" y="742" width="380" height="22" fill="#111111" />
+  <rect x="165" y="788" width="540" height="12" fill="#777777" fill-opacity="0.55" />
+  <rect x="165" y="814" width="460" height="12" fill="#777777" fill-opacity="0.4" />
+  <rect x="165" y="920" width="180" height="44" rx="4" fill="#111111" />
+  <circle cx="750" cy="942" r="22" fill="#FBB040" stroke="#111111" stroke-width="1.5" />
+  <text x="115" y="1095" fill="#777777" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="600" font-size="16" letter-spacing="3">4:5 SOCIAL FEED // SHOWCASE SLOT</text>
+</svg>

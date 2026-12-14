@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="reelSpot" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0%" stop-color="#FBB040" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#141414" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#141414" />
+  <rect width="800" height="600" fill="url(#reelSpot)" />
+  <!-- Layered vertical 9:16 frames -->
+  <rect x="165" y="115" width="210" height="370" rx="16" fill="#1C1C1C" stroke="#303030" stroke-width="1.5" transform="rotate(-7 270 300)" />
+  <rect x="425" y="115" width="210" height="370" rx="16" fill="#1C1C1C" stroke="#303030" stroke-width="1.5" transform="rotate(7 530 300)" />
+  <!-- Center primary 9:16 reel frame -->
+  <rect x="285" y="65" width="230" height="410" rx="22" fill="#0D0D0D" stroke="#F7F6F2" stroke-opacity="0.85" stroke-width="2" />
+  <rect x="305" y="92" width="190" height="330" rx="12" fill="#1E1913" stroke="#FBB040" stroke-opacity="0.45" stroke-width="1" />
+  <!-- Play reticle inside 9:16 frame -->
+  <circle cx="400" cy="257" r="42" fill="#FBB040" />
+  <polygon points="390,240 420,257 390,274" fill="#111111" />
+  <!-- Top progress bars -->
+  <rect x="318" y="106" width="52" height="4" rx="2" fill="#FBB040" />
+  <rect x="376" y="106" width="52" height="4" rx="2" fill="#F7F6F2" fill-opacity="0.35" />
+  <rect x="434" y="106" width="48" height="4" rx="2" fill="#F7F6F2" fill-opacity="0.35" />
+  <!-- Bottom bar -->
+  <rect x="358" y="452" width="84" height="5" rx="2.5" fill="#F7F6F2" fill-opacity="0.45" />
+  <text x="64" y="544" fill="#777777" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="3">9:16 VERTICAL MOTION // REELS</text>
+</svg>

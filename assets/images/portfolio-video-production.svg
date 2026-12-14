@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <radialGradient id="vpBeam" cx="0.22" cy="0.2" r="0.72">
+      <stop offset="0%" stop-color="#F7F6F2" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#FBB040" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#111111" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#121212" />
+  <rect width="1200" height="750" fill="url(#vpBeam)" />
+  <rect x="0" y="0" width="1200" height="58" fill="#0A0A0A" />
+  <rect x="0" y="692" width="1200" height="58" fill="#0A0A0A" />
+  <line x1="160" y1="692" x2="540" y2="410" stroke="#F7F6F2" stroke-opacity="0.22" stroke-width="2" />
+  <line x1="420" y1="692" x2="620" y2="410" stroke="#F7F6F2" stroke-opacity="0.22" stroke-width="2" />
+  <circle cx="885" cy="240" r="88" fill="#FBB040" fill-opacity="0.12" />
+  <circle cx="885" cy="240" r="32" fill="#F7F6F2" fill-opacity="0.75" />
+  <rect x="520" y="340" width="150" height="92" rx="6" fill="#0A0A0A" stroke="#FBB040" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="670" y="358" width="54" height="56" rx="4" fill="#1C1C1C" stroke="#F7F6F2" stroke-opacity="0.3" />
+  <line x1="560" y1="432" x2="510" y2="620" stroke="#2D2D2D" stroke-width="8" />
+  <line x1="630" y1="432" x2="680" y2="620" stroke="#2D2D2D" stroke-width="8" />
+  <path d="M120 128 V96 H160 M1040 96 H1080 V128 M120 622 V654 H160 M1040 654 H1080 V622" stroke="#FBB040" stroke-opacity="0.75" stroke-width="2.5" />
+</svg>

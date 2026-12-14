@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141414" />
+      <stop offset="55%" stop-color="#0E0E0E" />
+      <stop offset="100%" stop-color="#1A1A1A" />
+    </linearGradient>
+    <radialGradient id="studioSpot" cx="0.62" cy="0.42" r="0.56">
+      <stop offset="0%" stop-color="#FBB040" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#FBB040" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#111111" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="keyLight" cx="0.28" cy="0.25" r="0.52">
+      <stop offset="0%" stop-color="#F7F6F2" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#111111" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lensGlass" cx="0.44" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#342A1A" />
+      <stop offset="45%" stop-color="#161715" />
+      <stop offset="78%" stop-color="#0B0B0B" />
+      <stop offset="100%" stop-color="#222222" />
+    </radialGradient>
+    <linearGradient id="beam" x1="220" y1="120" x2="940" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F6F2" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FBB040" stop-opacity="0" />
+    </linearGradient>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.06" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#heroBg)" />
+  <rect width="1200" height="900" fill="url(#keyLight)" />
+  <rect width="1200" height="900" fill="url(#studioSpot)" />
+
+  <!-- Architectural studio grid -->
+  <g stroke="#F7F6F2" stroke-opacity="0.055" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="900" />
+    <line x1="400" y1="0" x2="400" y2="900" />
+    <line x1="600" y1="0" x2="600" y2="900" />
+    <line x1="800" y1="0" x2="800" y2="900" />
+    <line x1="1000" y1="0" x2="1000" y2="900" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="360" x2="1200" y2="360" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="0" y1="720" x2="1200" y2="720" />
+  </g>
+
+  <!-- Diagonal lighting beam -->
+  <polygon points="140,0 560,0 1080,900 540,900" fill="url(#beam)" />
+
+  <!-- Electric Lime LED studio practical light tube -->
+  <rect x="975" y="135" width="12" height="470" rx="6" fill="#FBB040" />
+  <rect x="965" y="125" width="32" height="490" rx="16" fill="#FBB040" fill-opacity="0.16" />
+
+  <!-- Cinema matte-box & optical rig silhouette -->
+  <g transform="translate(600, 450)">
+    <!-- Outer cinema frame border -->
+    <rect x="-380" y="-235" width="760" height="470" rx="4" stroke="#F7F6F2" stroke-opacity="0.22" stroke-width="1.5" />
+    <!-- Viewfinder corner ticks -->
+    <path d="M-380 -195 V-235 H-340 M340 -235 H380 V-195 M-380 195 V235 H-340 M340 235 H380 V195" stroke="#FBB040" stroke-width="2.5" />
+
+    <!-- Precision concentric lens assembly -->
+    <circle cx="0" cy="0" r="224" fill="#131313" stroke="#2D2D2D" stroke-width="2" />
+    <circle cx="0" cy="0" r="196" fill="#0B0B0B" stroke="#F7F6F2" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="6 8" />
+    <circle cx="0" cy="0" r="168" fill="url(#lensGlass)" stroke="#383838" stroke-width="2" />
+    <circle cx="0" cy="0" r="132" fill="none" stroke="#FBB040" stroke-opacity="0.45" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="92" fill="#090A09" stroke="#F7F6F2" stroke-opacity="0.14" stroke-width="1" />
+    <circle cx="0" cy="0" r="52" fill="#17140F" stroke="#FBB040" stroke-opacity="0.7" stroke-width="1.5" />
+
+    <!-- Optical reflections -->
+    <ellipse cx="-52" cy="-58" rx="34" ry="18" transform="rotate(-32 -52 -58)" fill="#F7F6F2" fill-opacity="0.18" />
+    <circle cx="48" cy="54" r="14" fill="#FBB040" fill-opacity="0.24" />
+    <circle cx="0" cy="0" r="8" fill="#FBB040" />
+
+    <!-- Focus crosshair ticks -->
+    <line x1="-28" y1="0" x2="-12" y2="0" stroke="#F7F6F2" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="12" y1="0" x2="28" y2="0" stroke="#F7F6F2" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="0" y1="-28" x2="0" y2="-12" stroke="#F7F6F2" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="0" y1="12" x2="0" y2="28" stroke="#F7F6F2" stroke-opacity="0.55" stroke-width="1.5" />
+  </g>
+
+  <!-- Floating editorial slate cards -->
+  <g>
+    <rect x="92" y="616" width="236" height="148" rx="6" fill="#161616" stroke="#2D2D2D" stroke-width="1.5" />
+    <rect x="114" y="640" width="54" height="6" rx="3" fill="#FBB040" />
+    <rect x="114" y="662" width="164" height="8" rx="2" fill="#F7F6F2" fill-opacity="0.82" />
+    <rect x="114" y="682" width="118" height="6" rx="2" fill="#777777" />
+    <rect x="114" y="718" width="192" height="22" rx="3" fill="#222222" />
+    <rect x="122" y="726" width="84" height="6" rx="2" fill="#FBB040" fill-opacity="0.8" />
+  </g>
+
+  <!-- Subtle film metadata bar -->
+  <g fill="#F7F6F2" fill-opacity="0.55" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="600" font-size="16" letter-spacing="3">
+    <text x="92" y="112">FRAME 01 // 24FPS</text>
+    <text x="860" y="788">OPTICS 50MM / F1.4</text>
+  </g>
+
+  <!-- Subtle organic film grain overlay -->
+  <rect width="1200" height="900" filter="url(#grain)" opacity="0.7" />
+</svg>

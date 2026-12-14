@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" fill="none">
+  <defs>
+    <filter id="pbShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="16" dy="22" stdDeviation="18" flood-color="#111111" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <rect width="1000" height="750" fill="#EAE6DC" />
+  <!-- Stone plinth -->
+  <rect x="90" y="470" width="820" height="280" fill="#DCD6C8" />
+  <!-- Charcoal cylindrical vessel -->
+  <g filter="url(#pbShadow)">
+    <rect x="200" y="190" width="180" height="310" rx="18" fill="#111111" />
+    <ellipse cx="290" cy="190" rx="90" ry="22" fill="#242424" stroke="#FBB040" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect x="242" y="290" width="96" height="6" fill="#FBB040" />
+  </g>
+  <!-- Off-white rigid monolith box -->
+  <g filter="url(#pbShadow)">
+    <rect x="435" y="150" width="320" height="370" rx="4" fill="#F7F6F2" stroke="#D2CDC1" stroke-width="1.5" />
+    <rect x="475" y="200" width="120" height="14" fill="#111111" />
+    <rect x="475" y="226" width="76" height="8" fill="#777777" />
+    <circle cx="670" cy="430" r="38" stroke="#111111" stroke-width="2" />
+    <circle cx="670" cy="430" r="14" fill="#FBB040" stroke="#111111" stroke-width="1.5" />
+  </g>
+</svg>
